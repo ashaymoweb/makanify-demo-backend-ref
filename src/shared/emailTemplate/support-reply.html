@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" style="font-family: Arial, sans-serif">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Support Response</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      a.button {
+        background-color: #dc4a1a;
+        color: white !important;
+        padding: 12px 20px;
+        text-decoration: none;
+        border-radius: 6px;
+        display: inline-block;
+        font-weight: bold;
+      }
+      .container {
+        max-width: 600px;
+        margin: auto;
+        padding: 24px;
+        background-color: #ffffff;
+        border: 1px solid #e8e8e8;
+        border-radius: 10px;
+      }
+      .footer {
+        text-align: center;
+        font-size: 12px;
+        color: #888888;
+        margin-top: 24px;
+      }
+      .query-box {
+        background-color: #f1f1f1;
+        padding: 16px;
+        border-left: 4px solid #dc4a1a;
+        margin: 16px 0;
+        white-space: pre-wrap;
+        font-style: italic;
+        color: #333;
+      }
+      .reply-box {
+        background-color: #fff7f2;
+        padding: 16px;
+        border-left: 4px solid #28a745;
+        margin: 16px 0;
+        white-space: pre-wrap;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body style="background-color: #f5f7fa; padding: 40px 0">
+    <div class="container">
+      <h2 style="color: #dc4a1a">Support Response</h2>
+      <p>Hello {{userName}},</p>
+      <p>We have reviewed your query. Please find our response below:</p>
+
+      <div class="query-box">
+        <strong>Your Query:</strong><br />
+        {{userQuery}}
+      </div>
+
+      <div class="reply-box">
+        <strong>Our Response:</strong><br />
+        {{adminReply}}
+      </div>
+
+      <p style="margin-top: 30px">
+        If you need further assistance, feel free to reply to this email.
+      </p>
+      <p>Thank you,<br /><strong>The Makanify Support Team</strong></p>
+    </div>
+
+    <div class="footer">
+      This is an automated message. If you did not submit a support query,
+      please ignore this email.
+    </div>
+  </body>
+</html>

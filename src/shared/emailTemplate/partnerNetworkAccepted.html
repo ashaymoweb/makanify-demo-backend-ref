@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Partner Request Accepted - Makanify</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+            line-height: 1.4;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .email-header {
+            padding: 32px 40px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: none;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            width: 24px;
+            height: 24px;
+            background-color: #ff4444;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .logo-icon::after {
+            content: "";
+            position: absolute;
+            top: 6px;
+            left: 6px;
+            width: 0;
+            height: 0;
+            border-left: 6px solid white;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .company-placeholder {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .email-content {
+            padding: 20px 40px 40px;
+            text-align: center;
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 30px;
+            background-color: #f0f0f0;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="60" cy="45" r="20" fill="%23666"/><path d="M20 100c0-22 18-40 40-40s40 18 40 40" fill="%23666"/></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .main-message {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+
+        .cta-button {
+            background-color: #ff4444;
+            color: white !important;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none !important;
+            display: inline-block;
+            margin-bottom: 50px;
+        }
+
+        .footer {
+            text-align: left;
+        }
+
+        .signature {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .team-name {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .website {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .disclaimer {
+            font-size: 11px;
+            color: #666;
+            line-height: 1.5;
+            padding: 30px 40px;
+            background-color: #f8f9fa;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <div class="logo">
+                <img src="https://app.makanify.com/images/fullLogo.png" alt="Makanify Logo"
+                    style="height: 20px; width: auto; border-radius: 4px" />
+            </div>
+            <div class="company-placeholder">{{companyName}}</div>
+        </div>
+
+        <div class="email-content">
+            <div class="profile-image"></div>
+
+            <div class="main-message">
+                Your partner request with {{senderName}} has been accepted.
+            </div>
+
+            <a href="{{partnerUrl}}" class="cta-button">Explore {{senderName}}'s
+                Properties</a>
+
+            <div class="footer">
+                <div class="signature">Thank you,</div>
+                <div class="team-name">The Makanify Team</div>
+                <div class="website">www.makanify.com</div>
+
+                <div class="social-icons" style="display: flex; gap: 12px; margin-bottom: 40px">
+                    <!-- Facebook -->
+                    <a href="{{ params.facebookUrl }}" target="_blank" style="display: inline-block">
+                        <img src="https://makanify-dev.codnestx.com/social-icons/fb.png" alt="Facebook" width="24"
+                            height="24" style="
+                display: block;
+                border: 0;
+                outline: none;
+                text-decoration: none;
+              " />
+                    </a>
+
+                    <!-- X (Twitter) -->
+                    <a href="{{ params.xUrl }}" target="_blank" style="display: inline-block">
+                        <img src="https://makanify-dev.codnestx.com/social-icons/twitter.png" alt="X" width="24"
+                            height="24" style="
+                display: block;
+                border: 0;
+                outline: none;
+                text-decoration: none;
+              " />
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="{{ params.instagramUrl }}" target="_blank" style="display: inline-block">
+                        <img src="https://makanify-dev.codnestx.com/social-icons/insta.png" alt="Instagram" width="24"
+                            height="24" style="
+                display: block;
+                border: 0;
+                outline: none;
+                text-decoration: none;
+              " />
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="{{ params.linkedInUrl }}" target="_blank" style="display: inline-block">
+                        <img src="https://makanify-dev.codnestx.com/social-icons/linkedIn.png" alt="LinkedIn" width="24"
+                            height="24" style="
+                display: block;
+                border: 0;
+                outline: none;
+                text-decoration: none;
+              " />
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            You are receiving this email because you have an active Makanify account
+            or were invited by your organization {{companyName}} to join. This
+            notification relates to your account or activity in the system. Please
+            do not reply to this email — it is automatically generated. For
+            assistance, contact your account admin or email hello@makanify.com.
+        </div>
+    </div>
+</body>
+
+</html>

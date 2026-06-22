@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quote Activity Notification</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        color: #333;
+        background-color: #f9f9f9;
+        padding: 20px;
+      }
+      .container {
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        border: 1px solid #ddd;
+      }
+      h2 {
+        color: #007bff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>📩 Quote Activity: {{title}}</h2>
+      <p><strong>Project:</strong> {{project}}</p>
+      <p><strong>Unit Number:</strong> {{unitNumber}}</p>
+      <p><strong>Comment:</strong> {{comment}}</p>
+      <p><strong>Final Amount:</strong> {{finalAmount}}</p>
+      <p>This is an automated notification regarding a quote-related activity.</p>
+    </div>
+  </body>
+</html>

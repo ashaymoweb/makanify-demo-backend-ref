@@ -1,0 +1,3 @@
+message,sender_id,approved_message,variable_count,variable_values,overall_url,dlt_content_template_id
+195319,MKNIFY,"Dear {#var#}, your OTP to login to Makanify is {#var#}. It is valid for 15 minutes only. Please do not share this with anyone. 
+- Makanify",2,Var1|Var2,https://www.fast2sms.com/dev/bulkV2?authorization=<YOUR_API_KEY>&route=dlt&sender_id=MKNIFY&message=195319&variables_values=Var1|Var2&numbers=<MOBILE_NUMBER>,1.20717557129449E+018

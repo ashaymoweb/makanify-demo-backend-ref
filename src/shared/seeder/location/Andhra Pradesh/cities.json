@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Anantapur",
+    "lat": 14.6818,
+    "long": 77.6000,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "West Godavari",
+    "lat": 16.80999,
+    "long": 81.52629,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Visakhapatnam",
+    "lat": 17.68009,
+    "long": 83.20161,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "YSR",
+    "lat": 14.47723,
+    "long": 78.80493,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Guntur",
+    "lat": 16.29974,
+    "long": 80.45729,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Prakasam",
+    "lat": 15.5000,
+    "long": 80.0499,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "SPSN Nellore",
+    "lat": 14.44260,
+    "long": 79.98646,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "East Godavari",
+    "lat": 17.0000,
+    "long": 81.7833,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Vizianagaram",
+    "lat": 18.1167,
+    "long": 83.4167,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Chittoor",
+    "lat": 13.2172,
+    "long": 79.1000,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Srikakulam",
+    "lat": 18.29697,
+    "long": 83.89678,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Kurnool",
+    "lat": 15.83454,
+    "long": 78.02937,
+    "stateName": "Andhra Pradesh"
+  },
+  {
+    "name": "Krishna",
+    "lat": 16.3100,
+    "long": 81.1300,
+    "stateName": "Andhra Pradesh"
+  }
+]

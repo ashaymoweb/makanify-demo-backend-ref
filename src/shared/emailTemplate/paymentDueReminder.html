@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Due Reminder</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f6f7fb;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .card {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 24px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      }
+      .title {
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0 0 12px;
+        color: #111827;
+      }
+      .text {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #374151;
+        margin: 0 0 12px;
+      }
+      .muted {
+        color: #6b7280;
+      }
+      .pill {
+        display: inline-block;
+        padding: 6px 10px;
+        background: #eef2ff;
+        color: #3730a3;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .footer {
+        margin-top: 16px;
+        font-size: 12px;
+        color: #6b7280;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1 class="title">Payment Due Reminder</h1>
+
+        <p class="text">Hi {{customerName}},</p>
+
+        <p class="text">
+          This is a reminder that your payment for
+          <span class="pill">{{paymentStage}}</span>
+          is due on <strong>{{dueDate}}</strong>.
+        </p>
+
+        <p class="text muted">
+          Amount due: <strong>{{dueAmount}}</strong>
+        </p>
+
+        <p class="text">
+          Please proceed with the payment at the earliest.
+        </p>
+
+        <div class="footer">Thanks,<br />{{companyName}}</div>
+      </div>
+    </div>
+  </body>
+</html>

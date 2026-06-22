@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Activity - Makanify</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            padding: 30px 40px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .content {
+            padding: 20px 40px 40px;
+        }
+
+        .greeting {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .message {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+        .details {
+            background: #f8f9fa;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .details p {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .files {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .files a {
+            color: #EF5729;
+            text-decoration: none;
+        }
+
+        .files a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .disclaimer {
+            font-size: 11px;
+            color: #666;
+            padding: 20px 40px;
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-container">
+
+        <!-- Header -->
+        <div class="header">
+            <img src="https://app.makanify.com/images/fullLogo.png"
+                 alt="Makanify Logo"
+                 style="height: 20px;" />
+            <div>{{companyName}}</div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <div class="greeting">Hello {{fullName}},</div>
+
+            <div class="message">
+                A new file-related activity has been created.
+            </div>
+
+            <!-- Details -->
+            <div class="details">
+                <p><strong>Title:</strong> {{title}}</p>
+                <p><strong>Project:</strong> {{project}}</p>
+                <p><strong>Comment:</strong> {{comment}}</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>Thanks,</p>
+                <p><strong>Makanify Team</strong></p>
+            </div>
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="disclaimer">
+            This is an automated notification from Makanify. Please do not reply.
+        </div>
+
+    </div>
+</body>
+</html>
